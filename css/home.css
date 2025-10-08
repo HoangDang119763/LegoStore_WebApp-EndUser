@@ -1,0 +1,70 @@
+.container {
+  border: 2px solid var(--primary-color);
+  border-radius: 10px;
+  padding: 2rem; /* 20px = 2rem */
+  background-color: #ffffff;
+  width: 100%;
+  text-align: center;
+  margin-bottom: 2rem; /* 20px = 2rem */
+}
+
+.header-title {
+  line-height: 3rem; /* 30px = 3rem */
+  color: var(--border-color);
+  font-size: 2.8rem; /* 28px = 2.8rem */
+  margin-bottom: 1rem; /* 10px = 1rem */
+}
+
+.intro-text {
+  font-size: 1.6rem; /* 16px = 1.6rem */
+  color: #333;
+  margin-bottom: 2rem; /* 20px = 2rem */
+}
+
+.sections {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem; /* 20px = 2rem */
+  margin-bottom: 2rem; /* 20px = 2rem */
+}
+
+.section {
+  flex: 1;
+  min-width: 25rem; /* 250px = 25rem */
+  border: 1px solid var(--primary-color);
+  border-radius: 10px;
+  padding: 1.5rem; /* 15px = 1.5rem */
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  color: var(--border-color);
+  font-size: 2rem; /* 20px = 2rem */
+}
+
+.section-text {
+  color: #555;
+  font-size: 1.4rem; /* 14px = 1.4rem */
+}
+
+.reason_container {
+  justify-items: center;
+}
+
+.reasons-title {
+  color: var(--border-color);
+  font-size: 2.4rem; /* 24px = 2.4rem */
+}
+
+.reasons {
+  padding: 10px;
+}
+
+.reason-item {
+  display: flex; /* Sử dụng flex cho từng mục */
+  align-items: center; /* Căn giữa các mục theo chiều dọc */
+  color: #555;
+  font-size: 1.6rem; /* 16px = 1.6rem */
+  margin-bottom: 1rem; /* 10px = 1rem */
+}

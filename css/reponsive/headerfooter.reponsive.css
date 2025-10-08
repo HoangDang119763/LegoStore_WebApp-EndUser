@@ -1,0 +1,164 @@
+/* Reponsive */
+@media only screen and (max-width: 800px) {
+  .item {
+    width: calc(33.3% - 10px);
+    height: calc(30% - 10px);
+  }
+
+  .product-data {
+    width: calc(40.3% - 10px);
+    height: calc(30% - 10px);
+  }
+
+  .header__navbar {
+    display: none;
+  }
+
+  .header__navbar-list {
+    padding-top: 5px;
+    width: 100%;
+    background-color: var(--primary-color);
+    margin: 2px 0;
+    border: var(--border-color) 2px solid;
+  }
+
+  .header__cart {
+    display: none;
+  }
+
+  .header__menu {
+    display: flex;
+  }
+
+  .modal__body {
+    top: 40%;
+  }
+
+  .auth-form__aside {
+    margin-top: 5px;
+  }
+
+  .auth-form__controls {
+    margin-top: 25px;
+  }
+
+  .content-order-group .content-order-info {
+    font-size: 1rem;
+    padding: 0.9rem;
+    height: 40px;
+    text-align: center;
+  }
+
+  .manage_data {
+    font-size: 1.8rem;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .item {
+    width: calc(50% - 10px); /* Hai item trên một hàng */
+    height: calc(30% - 10px);
+  }
+
+  .bodytop__right {
+    width: 100%;
+  }
+
+  .bodytop__left {
+    display: none;
+  }
+
+  .header__logo {
+    display: block;
+    text-align: center;
+    width: 100px;
+  }
+
+  .header__menu {
+    width: 80px;
+  }
+
+  .header__search {
+    margin-left: 10px;
+    flex: 1;
+  }
+  .header__search-select {
+    display: none;
+  }
+
+  .bodymiddle__container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .modal__body {
+    top: 50%;
+  }
+
+  .auth-form {
+    width: 400px;
+  }
+
+  .auth-form__header {
+    margin-top: 5px;
+  }
+
+  .auth-form__aside {
+    margin-top: 5px;
+  }
+
+  .auth-form__controls {
+    margin-top: 10px;
+    margin-bottom: 5px;
+  }
+
+  .auth-form__form label {
+    color: var(--primary-color);
+    font-size: 1.4rem;
+  }
+
+  .form-message {
+    margin-top: 2px;
+    font-size: 1.2rem;
+  }
+
+  .auth-form__input {
+    font-size: 1.4rem;
+  }
+
+  .auth-form__socials {
+    padding: 8px 18px;
+  }
+
+  .auth-form__socials-icon {
+    font-size: 1.2rem;
+  }
+
+  .auth-form__socials-title {
+    margin: 0 20px;
+  }
+
+  .product-containter {
+    width: 100%;
+  }
+
+  .content-detail {
+    font-size: 1.4rem;
+    padding: 10px;
+  }
+
+  .content-order-info,
+  .order-item {
+    flex: 1 1 100%; /* Chiếm toàn bộ chiều rộng trên màn hình nhỏ */
+    margin: 5px 0; /* Thêm khoảng cách giữa các mục */
+  }
+  .content-order-group .content-order-info {
+    font-size: 1.2rem;
+    padding: 0.8rem;
+    height: 50px;
+    text-align: center;
+  }
+
+  .manage_data {
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,49 @@
+@media only screen and (max-width: 900px) {
+  .bodytop {
+    display: block;
+    padding: 0 10px;
+  }
+
+  .body__left {
+    width: 100%;
+    margin: 5px auto;
+  }
+
+  .body__right {
+    width: 100%;
+    margin: 10px auto;
+  }
+
+  .cart__table th,
+  .cart__table td {
+    font-size: 1.4rem; /* Giảm kích thước chữ trên màn hình nhỏ */
+    padding: 6px; /* Giảm padding */
+  }
+
+  .cart__table td {
+    width: 100%; /* Chiếm toàn bộ chiều rộng */
+  }
+
+  .cart_product-quantity {
+    font-size: 1.2rem;
+  }
+
+  .quantity-btn {
+    min-width: 25px;
+    font-size: 1.4rem;
+  }
+
+  .inputQuantityCart {
+    max-width: 25px;
+  }
+}
+
+@media only screen and (max-width: 600px) {
+  .auth-form-address__container {
+    width: 400px;
+  }
+
+  .auth-form-address__controls {
+    margin-top: 70px;
+  }
+}
